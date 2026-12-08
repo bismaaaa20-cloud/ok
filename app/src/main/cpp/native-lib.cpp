@@ -2,6 +2,7 @@
 #include <chrono>
 #include <string>
 #include <algorithm>
+#include <cstdlib>
 
 #include "lua.h"
 #include "lualib.h"
